@@ -50,9 +50,9 @@ Recorded evidence, not a person's tick, decides which model runs a skill and wha
 </details>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg?v=ad007144">
-  <source media="(prefers-color-scheme: light)" srcset="assets/numbers-light.svg?v=32b9254d">
-  <img alt="Measured 2026-12-06: 498 npm downloads of @chrissgon/perfectui in the last 30 days; 53 skills and 4 agents in openhora." src="assets/numbers-dark.svg?v=ad007144" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg?v=75704dc1">
+  <source media="(prefers-color-scheme: light)" srcset="assets/numbers-light.svg?v=606305f0">
+  <img alt="Measured 2026-12-13: 472 npm downloads of @chrissgon/perfectui in the last 30 days; 53 skills and 4 agents in openhora." src="assets/numbers-dark.svg?v=75704dc1" width="100%">
 </picture>
 
 ## What I write about
